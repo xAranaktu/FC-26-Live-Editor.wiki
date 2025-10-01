@@ -1,0 +1,10 @@
+* [Home](https://github.com/xAranaktu/FC-26-Live-Editor/wiki)
+* [Getting Started](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Getting-Started)
+* [LUA API v2](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2)
+* Guides
+    * [Editing Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Player)
+        * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Miniface)
+    * [Editing Team](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Team)
+        * [Transfer Bans](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Transfer-Bans)
+    * [Editing Database](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Database)
+    * [Advanced Filters](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Advanced-Filters)
