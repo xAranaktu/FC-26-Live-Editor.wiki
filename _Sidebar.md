@@ -7,4 +7,5 @@
     * [Editing Team](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Team)
         * [Transfer Bans](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Transfer-Bans)
     * [Editing Database](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Database)
+    * [Creating Job Offers](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Creating-Job-Offer)
     * [Advanced Filters](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Advanced-Filters)
