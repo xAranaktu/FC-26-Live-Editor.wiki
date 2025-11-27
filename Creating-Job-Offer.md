@@ -1,13 +1,11 @@
 # Table of Contents
-- [Video](#video)
 - [Creating Offer From Any Club](#Creating-Offer-From-Any-Club)
 - [Creating Offer From Any National Team](#Creating-Offer-From-Any-National-Team)
 
-# Video
-
-[![video](https://i.imgur.com/wA3fTFz.png)](https://vimeo.com/1025085048)
 
 # Creating Offer From Any Club
+
+[![video](https://i.imgur.com/yG2H9t7.png)](https://vimeo.com/1141101027)
 
 1. Load your career mode save
 2. Open team editor for the team you want to generate job offer from ([Check this guide](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Team#open-team-editor))
@@ -15,12 +13,14 @@
 
 ![](https://i.imgur.com/K0jSWFB.png)
 
-4. In-game open `Notifications` -> `Inbox` and accept the job offer
+4. In-game open `Manager Market` -> find the team and accept the job offer
 
-![](https://i.imgur.com/rS5ML3n.png)
-![](https://i.imgur.com/Io5hQ8D.png)
+![](https://i.imgur.com/NlmhbeP.png)
+![](https://i.imgur.com/N7VFqYV.png)
+![](https://i.imgur.com/4o8p0ij.png)
 
 # Creating Offer From Any National Team
+[![video](https://i.imgur.com/wA3fTFz.png)](https://vimeo.com/1025085048?fl=pl&fe=sh#t=33s)
 
 1. Load your career mode save
 2. Open team editor for the team you want to generate job offer from ([Check this guide](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Team#open-team-editor))
