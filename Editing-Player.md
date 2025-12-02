@@ -111,7 +111,7 @@ In `Player Editor` -> `Other` you can find two fields:
 
 ![](https://i.imgur.com/cLhW6IW.png)
 
-This is similar to [Freeze Lineup](https://github.com/xAranaktu/FC-25-Live-Editor/wiki/Formation-Editor#how-to-freeze-lineup), but instead of freezing lineup of 11 players, you can just ensure that 1, 2 or 3 players for example will be included in starting 11 and the rest will be decided by Manager AI.
+This is similar to [Freeze Lineup](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Formation-Editor#how-to-freeze-lineup), but instead of freezing lineup of 11 players, you can just ensure that 1, 2 or 3 players for example will be included in starting 11 and the rest will be decided by Manager AI.
 
 ![](https://i.imgur.com/0hy8FlR.png)
 
