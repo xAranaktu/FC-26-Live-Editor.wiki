@@ -2,7 +2,7 @@
 
 Gameplay attribulator editor can be used to create gameplay mods. Over the years, several threads have been created in various forums ([FIFA 23 Gameplay Lab](https://evoweb.uk/threads/fifa-23-gameplay-lab.94042/) for example) where people shared their knowledge about editing gameplay files in FIFA, so if you are new to gameplay modding you should start from there.
 
-Live Editor gives you access to `Fifa/Attribulator/Gameplay/groups` & `Fifa/Attribulator/PreMatch/groups` that you can find in FET that to this day were used by gameplay modders. I believe that now, when it's possible to edit the gameplay with live editor it should make the process of modifying and understanding gameplay faster and easier because to test the changes you just need to restart the match, not the whole game.
+Live Editor gives you access to `Fifa/Attribulator/Gameplay/groups`, `Fifa/Attribulator/PreMatch/groups` & `Fifa/Attribulator/Perks/groups` that you can find in FET that to this day were used by gameplay modders. I believe that now, when it's possible to edit the gameplay with live editor it should make the process of modifying and understanding gameplay faster and easier because to test the changes you just need to restart the match, not the whole game.
 
 ## Fields
 
@@ -35,6 +35,7 @@ void GameplayAttribulatorManager:SaveToFile(string filepath)
 | Type | Name | Description |
 | -----| ---- | ----------- |
 | string | filepath | Full file path where data should be exported. If not provided the data will be exported to "C:\FC 26 Live Editor\gameplayattribdb.json" |
+| string | db_name | attrib db name. One of: gameplayattribdb, prematchattribdb, perksattribdb, simulation, penta |
 
 > *Returns*
 
@@ -74,6 +75,7 @@ Doesn't return anything
 
 ```
 -- Change soccer ball radius from 0.365 to 3.0
+-- If you are using realistic gameplay you may need to edit "AttribDBRuntime_simulation" instead of "AttribDBRuntime_gameplayattribdb"
 
 LE.gameplay_attribulator_manager:SetVar("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius", "3.0")
 ```
@@ -103,6 +105,7 @@ Doesn't return anything
 
 ```
 -- Change soccer ball radius from 0.365 to 3.0
+-- If you are using realistic gameplay you may need to edit "AttribDBRuntime_simulation" instead of "AttribDBRuntime_gameplayattribdb"
 
 LE.gameplay_attribulator_manager:SetFloatValue("AttribDBRuntime_gameplayattribdb/gp_physics/gp_physics_soccerball/Soccerball_Radius", 3.0)
 ```
