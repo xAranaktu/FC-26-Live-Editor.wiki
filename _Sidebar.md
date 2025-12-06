@@ -9,6 +9,7 @@
     * [Editing Team](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Team)
         * [Coaches](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Team-Coaches)
         * [Transfer Bans](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Transfer-Bans)
+        * [Formation Editor](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Formation-Editor)
     * [VPRO - Contract Objectives Bypass](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/VPRO-Contract-Objectives-Bypass)
     * [Editing Database](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Database)
     * [Creating Job Offers](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Creating-Job-Offer)
