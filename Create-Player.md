@@ -1,6 +1,5 @@
 # Create Player
 
-Since Live Editor v25.3.3 you can now easily create new players with given playerid.
 
 To create new player go to `Players` -> `Data` -> `Create New`
 ![](https://i.imgur.com/XIi5Q2z.png)

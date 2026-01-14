@@ -2,6 +2,7 @@
 * [Getting Started](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Getting-Started)
 * [LUA API v2](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2)
 * Guides
+    * [Creating Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Create-Player)
     * [Editing Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Player)
         * [Player Development](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Development)
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Miniface)
