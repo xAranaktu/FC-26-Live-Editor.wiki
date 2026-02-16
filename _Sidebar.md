@@ -16,3 +16,5 @@
     * [Creating Job Offers](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Creating-Job-Offer)
     * [Player Transfers](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Transfers)
     * [Advanced Filters](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Advanced-Filters)
+* FOR MOD CREATORS
+    * [Solution for "Unsupported Career Mode Leagues & Teams"](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/CM-Unsupported)
