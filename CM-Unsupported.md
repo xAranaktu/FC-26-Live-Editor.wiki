@@ -32,6 +32,9 @@ Example content of the `LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv` file.
 
 Made only for demonstration purpose.
 
+DOWNLOAD TEMPLATE FILE:
+[LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv](https://www.mediafire.com/file/ty14yo8qvx8ltg2/LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv/file)
+
 ```
 id,is_league,is_supported,delete_players,release_players_from_national_team,delete_manager
 111114,0,1,0,0,0
