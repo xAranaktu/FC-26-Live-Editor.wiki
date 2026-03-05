@@ -21,10 +21,10 @@ The file must contain 6 columns:
 - `is_league` - `1` or `0`. Should be `1` if the `id` is league, otherwise set it to `0`
 - `is_supported` - `1` or `0`. `1` if you want to keep team/league, `0` if you want to delete it
 - `delete_players` - `1` or `0`. Delete players when delete team
-- `release_players_from_national_team` - `1` or `0`. Not sure about that one. I think it will transfer player from national team to free agents instead of deleting him.
+- `delete_player_related_records` - `1` or `0`. Delete records from teamplayerlinks, playerloans etc. `delete_players` must be equal to `1` for this to work
 - `delete_manager`. `1` or `0`. Delete manager when delete team. I think it should always be `1`
 
-![](https://i.imgur.com/WZ2iD2U.png)
+![](https://i.imgur.com/24x07gG.png)
 
 # Example
 
@@ -36,7 +36,7 @@ DOWNLOAD TEMPLATE FILE:
 [LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv](https://www.mediafire.com/file/ty14yo8qvx8ltg2/LE_CM_SUPPORTED_LEAGUES_AND_TEAMS.csv/file)
 
 ```
-id,is_league,is_supported,delete_players,release_players_from_national_team,delete_manager
+id,is_league,is_supported,delete_players,delete_player_related_records,delete_manager
 111114,0,1,0,0,0
 111205,0,1,0,0,0
 1337,0,0,1,0,1
