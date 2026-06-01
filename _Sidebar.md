@@ -5,6 +5,7 @@
     * [Creating Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Create-Player)
     * [Editing Manager](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Manager)
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Manager-Miniface)
+        * [Importing Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Importing-Manager-Miniface)
     * [Editing Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Player)
         * [Player Development](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Development)
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Miniface)
@@ -19,4 +20,5 @@
     * [Player Transfers](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Transfers)
     * [Advanced Filters](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Advanced-Filters)
 * FOR MOD CREATORS
+    * [Editing Hardcoded Compdata Limits](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Compdata-Limits)
     * [Solution for "Unsupported Career Mode Leagues & Teams"](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/CM-Unsupported)
