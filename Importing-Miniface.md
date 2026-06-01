@@ -13,7 +13,7 @@ This feature doesn't work for created player in player career mode and for homeg
 
 # Game file format
 
-To avoid any potential errors you should use the same image format and size as the game uses. FC 26is using [DDS](https://en.wikipedia.org/wiki/DirectDraw_Surface) ([DXT5](https://en.wikipedia.org/wiki/S3_Texture_Compression)) textures, the height and width of image is 180px.
+To avoid any potential errors you should use the same image format and size as the game uses. FC 26 is using [DDS](https://en.wikipedia.org/wiki/DirectDraw_Surface) ([DXT5](https://en.wikipedia.org/wiki/S3_Texture_Compression)) textures, the height and width of image is 180px.
 
 # Converting image
 To convert the image manually I'm using [paint.net](https://www.getpaint.net/) which allows you to change format to BC3 (linear, DXT5) while saving the image.

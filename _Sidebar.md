@@ -4,6 +4,7 @@
 * Guides
     * [Creating Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Create-Player)
     * [Editing Manager](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Manager)
+        * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Manager-Miniface)
     * [Editing Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Player)
         * [Player Development](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Development)
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Miniface)

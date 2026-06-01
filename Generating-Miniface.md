@@ -1,5 +1,5 @@
 With the Live Editor you can generate the minifaces for your players. 
-The tool is using the `Player Capture System` created by EA that game is using for generating the miniface for your created player or homegrown talent.
+The tool is using the `Player Capture System` created by EA that game is using for generating the miniface for your created player.
 
 If you want to use custom picture, check the [Importing Miniface Guide](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Importing-Miniface)
 
