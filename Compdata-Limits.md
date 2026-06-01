@@ -1,6 +1,6 @@
 # Compdata Limits
 
-Live Editor provides a solution for editing compdata limits that are hardcoded in the game executable.
+Live Editor provides a solution for editing compdata limits that are hardcoded in the game's executable.
 
 # How to edit the limits
 
