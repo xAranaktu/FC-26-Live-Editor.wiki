@@ -58,7 +58,7 @@ To open player editor:
 
 # Editing Attributes
 
-[Video](https://youtu.be/POSxSDRGaDc) that you can follow
+[Video](https://vimeo.com/1022882656?fl=tl&fe=ec) that you can follow
 
 To edit player attributes:
 1. Click on `Attributes` Tab

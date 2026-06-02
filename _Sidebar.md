@@ -7,6 +7,7 @@
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Manager-Miniface)
         * [Importing Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Importing-Manager-Miniface)
     * [Editing Player](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Editing-Player)
+        * [Bulk Edit](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Bulk-Editing)
         * [Player Development](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Player-Development)
         * [Generating Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Generating-Miniface)
         * [Importing Miniface](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/Importing-Miniface)
