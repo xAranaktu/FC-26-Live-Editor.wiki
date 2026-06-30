@@ -47,4 +47,14 @@ It means that the auth server is probably blocked by your firewall and you need 
 
 to the whitelist. 
 
-If it's blocked completly in your country you need VPN
+If you are for example from China you need VPN
+```
+1. Use a VPN and enable TUN mode.
+2. Add LE to the whitelist in your firewall settings.
+3. Use the VPN's global proxy instead of rule-based proxy.
+4. Keep your JSON file safe to prevent being logged out.
+
+The most important thing here is that you must use TUN mode, because LE's verification cannot be resolved directly through the VPN — it can only be forced to go through the VPN traffic via TUN mode. Clash Verge can handle this issue perfectly.
+```
+
+(Thanks @Ayu)
