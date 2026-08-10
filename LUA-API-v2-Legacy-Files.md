@@ -6,8 +6,8 @@ Provides access to the legacy files.
 
 *List of functions for managing legacy files*
 
-*[LegacyFileExist](#LegacyFileExist)
-*[LegacyFileExport](#LegacyFileExport)
+* [LegacyFileExist](#LegacyFileExist)
+* [LegacyFileExport](#LegacyFileExport)
 
 ## LegacyFileExist
 
