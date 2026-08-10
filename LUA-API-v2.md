@@ -31,6 +31,7 @@ The biggest improvements since previous version of my LUA API are:
 * [Gameplay Attribulator](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2-Gameplay-Attribulator)
 * [Game Localization Manager](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2-Game-Localization-Manager)
 * [Player Development Manager](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2-Player-Development-Manager)
+* [Legacy Files](https://github.com/xAranaktu/FC-26-Live-Editor/wiki/LUA-API-v2-Legacy-Files)
 
 ## LE_VERSION
 

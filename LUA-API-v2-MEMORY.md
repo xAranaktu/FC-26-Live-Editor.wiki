@@ -10,6 +10,9 @@ This class doesn't have any fields.
 
 ## Methods
 
+* [AllocateMemory](#AllocateMemory)
+* [DeallocateMemory](#DeallocateMemory)
+
 *Writing to process memory:*
 
 * [WriteBytes](#WriteBytes)
@@ -18,6 +21,7 @@ This class doesn't have any fields.
 * [WriteFloat](#WriteFloat)
 * [WriteQword](#WriteQword)
 * [WriteString](#WriteString)
+* [WriteJMP](#WriteJMP)
 
 *Reading from process memory:*
 
@@ -34,6 +38,63 @@ This class doesn't have any fields.
 * [AOBScanGameModule](#AOBScanGameModule)
 * [AOBScanRegion](#AOBScanModule)
 * [ResolvePtr](#ResolvePtr)
+
+## AllocateMemory
+
+*Perform [VirtualAlloc](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualalloc)*
+
+> *Declaration*
+
+```
+unsigned __int64 MEMORY:AllocateMemory(unsigned __int64 lpAddress, __int64 dwSize, int flAllocationType, int flProtect)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | lpAddress | The starting address of the region to allocate. |
+| [__int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | dwSize | The size of the region, in bytes |
+| [int](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | flAllocationType | The type of memory allocation |
+| [int](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | flProtect | The memory protection for the region of pages to be allocated |
+
+> *Returns*
+
+If the function succeeds, the return value is the base address of the allocated region of page
+
+> *Example*
+
+```
+-- MEMORY:AllocateMemory
+```
+
+## DeallocateMemory
+
+*Perform [VirtualFree](https://learn.microsoft.com/en-us/windows/win32/api/memoryapi/nf-memoryapi-virtualfree)*
+
+> *Declaration*
+
+```
+bool MEMORY:DeallocateMemory(unsigned __int64 lpAddress, __int64 dwSize, int dwFreeType)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | lpAddress | A pointer to the base address of the region of pages to be freed |
+| [__int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | dwSize | The size of the region of memory to be freed, in bytes |
+| [int](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | dwFreeType | The type of free operation |
+
+> *Returns*
+
+If the function succeeds, the return value is nonzero
+
+> *Example*
+
+```
+-- MEMORY:DeallocateMemory
+```
 
 ## WriteBytes
 
@@ -202,6 +263,34 @@ Returns *true* if the data was successfully written
 ```
 -- MEMORY:WriteString
 ```
+
+## WriteJMP
+
+*Writes simple jump instruction (0xE9) from given memory address to given memory address*
+
+> *Declaration*
+
+```
+void MEMORY:WriteJMP(unsigned __int64 from_address, unsigned __int64 to_address)
+```
+
+> *Parameters*
+
+| Type | Name | Description |
+| -----| ---- | ----------- |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | from_address | Address jump from |
+| [unsigned __int64](https://learn.microsoft.com/en-us/cpp/cpp/data-type-ranges?view=msvc-170) | to_address | Address jump to |
+
+> *Returns*
+
+Doesn't return anything
+
+> *Example*
+
+```
+-- MEMORY:WriteJMP
+```
+
 
 ## ReadBytes
 
